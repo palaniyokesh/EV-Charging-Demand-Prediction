@@ -1,0 +1,7 @@
+TargetScenario,Strategy,TrainSamples,TrainPosRate,Accuracy,Precision,Recall,F1_Score,ROC_AUC
+"PeakDemand (>= 23.20 kWh, 25.2% pos)",Baseline (No Resampling),58239,0.2516,0.9425,0.8838,0.8903,0.887,0.9843
+"PeakDemand (>= 23.20 kWh, 25.2% pos)",Random Oversampling,87170,0.5,0.9352,0.8246,0.9453,0.8808,0.9843
+"PeakDemand (>= 23.20 kWh, 25.2% pos)",SMOTE,87170,0.5,0.9405,0.857,0.9187,0.8868,0.9837
+"PeakDemand (>= 23.20 kWh, 25.2% pos)",ADASYN,86404,0.4956,0.9384,0.8419,0.932,0.8847,0.9835
+"HighDemand (>= median, 50.0% pos)",Baseline (No Resampling),58239,0.5,0.9369,0.9171,0.96,0.938,0.9814
+"HighDemand (>= median, 50.0% pos)",SMOTE,58242,0.5,0.937,0.9182,0.9589,0.9381,0.9813

@@ -1,0 +1,255 @@
+{
+  "median_demand_threshold": 14.12,
+  "global_mean_demand": 17.4483,
+  "train_rows": 58239,
+  "test_rows": 14560,
+  "train_high_demand_rate": 0.5,
+  "test_high_demand_rate": 0.4976,
+  "locations": [
+    "accommodation",
+    "apartment",
+    "bus garage",
+    "camping",
+    "company",
+    "golf",
+    "hotel",
+    "market",
+    "public area",
+    "public institution",
+    "public parking lot",
+    "resort",
+    "restaurant",
+    "sightseeing"
+  ],
+  "location_stats": {
+    "accommodation": {
+      "avg_demand": 27.4419,
+      "sessions": 150,
+      "avg_charger_sessions": 75.0
+    },
+    "apartment": {
+      "avg_demand": 18.7954,
+      "sessions": 11224,
+      "avg_charger_sessions": 41.3
+    },
+    "bus garage": {
+      "avg_demand": 23.3308,
+      "sessions": 23,
+      "avg_charger_sessions": 3.3
+    },
+    "camping": {
+      "avg_demand": 25.1566,
+      "sessions": 1304,
+      "avg_charger_sessions": 186.3
+    },
+    "company": {
+      "avg_demand": 16.2292,
+      "sessions": 6046,
+      "avg_charger_sessions": 45.1
+    },
+    "golf": {
+      "avg_demand": 17.0081,
+      "sessions": 823,
+      "avg_charger_sessions": 34.3
+    },
+    "hotel": {
+      "avg_demand": 14.7009,
+      "sessions": 6867,
+      "avg_charger_sessions": 52.8
+    },
+    "market": {
+      "avg_demand": 16.5428,
+      "sessions": 2390,
+      "avg_charger_sessions": 22.8
+    },
+    "public area": {
+      "avg_demand": 17.8674,
+      "sessions": 11260,
+      "avg_charger_sessions": 26.6
+    },
+    "public institution": {
+      "avg_demand": 17.371,
+      "sessions": 5618,
+      "avg_charger_sessions": 14.7
+    },
+    "public parking lot": {
+      "avg_demand": 17.3595,
+      "sessions": 2716,
+      "avg_charger_sessions": 13.7
+    },
+    "resort": {
+      "avg_demand": 17.3285,
+      "sessions": 7077,
+      "avg_charger_sessions": 52.0
+    },
+    "restaurant": {
+      "avg_demand": 17.767,
+      "sessions": 1778,
+      "avg_charger_sessions": 15.7
+    },
+    "sightseeing": {
+      "avg_demand": 15.2049,
+      "sessions": 963,
+      "avg_charger_sessions": 8.5
+    }
+  },
+  "location_chargertype_stats": {
+    "accommodation|0": {
+      "avg_demand": 28.774,
+      "avg_duration": 264.9,
+      "sessions": 150
+    },
+    "apartment|0": {
+      "avg_demand": 18.801,
+      "avg_duration": 213.2,
+      "sessions": 10777
+    },
+    "apartment|1": {
+      "avg_demand": 18.717,
+      "avg_duration": 51.1,
+      "sessions": 447
+    },
+    "bus garage|1": {
+      "avg_demand": 28.446,
+      "avg_duration": 28.2,
+      "sessions": 23
+    },
+    "camping|0": {
+      "avg_demand": 25.296,
+      "avg_duration": 242.7,
+      "sessions": 1297
+    },
+    "camping|1": {
+      "avg_demand": 21.269,
+      "avg_duration": 52.9,
+      "sessions": 7
+    },
+    "company|0": {
+      "avg_demand": 15.841,
+      "avg_duration": 159.4,
+      "sessions": 5604
+    },
+    "company|1": {
+      "avg_demand": 21.09,
+      "avg_duration": 36.4,
+      "sessions": 442
+    },
+    "golf|0": {
+      "avg_demand": 16.914,
+      "avg_duration": 166.9,
+      "sessions": 802
+    },
+    "golf|1": {
+      "avg_demand": 20.18,
+      "avg_duration": 61.5,
+      "sessions": 21
+    },
+    "hotel|0": {
+      "avg_demand": 14.483,
+      "avg_duration": 150.4,
+      "sessions": 6618
+    },
+    "hotel|1": {
+      "avg_demand": 20.278,
+      "avg_duration": 76.9,
+      "sessions": 249
+    },
+    "market|0": {
+      "avg_demand": 12.544,
+      "avg_duration": 151.2,
+      "sessions": 1275
+    },
+    "market|1": {
+      "avg_demand": 21.099,
+      "avg_duration": 34.6,
+      "sessions": 1115
+    },
+    "public area|0": {
+      "avg_demand": 17.592,
+      "avg_duration": 180.4,
+      "sessions": 7626
+    },
+    "public area|1": {
+      "avg_demand": 18.448,
+      "avg_duration": 33.4,
+      "sessions": 3634
+    },
+    "public institution|0": {
+      "avg_demand": 16.66,
+      "avg_duration": 190.3,
+      "sessions": 3126
+    },
+    "public institution|1": {
+      "avg_demand": 18.263,
+      "avg_duration": 32.0,
+      "sessions": 2492
+    },
+    "public parking lot|0": {
+      "avg_demand": 14.669,
+      "avg_duration": 192.9,
+      "sessions": 286
+    },
+    "public parking lot|1": {
+      "avg_demand": 17.675,
+      "avg_duration": 33.9,
+      "sessions": 2430
+    },
+    "resort|0": {
+      "avg_demand": 17.271,
+      "avg_duration": 174.7,
+      "sessions": 6961
+    },
+    "resort|1": {
+      "avg_demand": 20.756,
+      "avg_duration": 48.3,
+      "sessions": 116
+    },
+    "restaurant|0": {
+      "avg_demand": 15.575,
+      "avg_duration": 183.7,
+      "sessions": 1414
+    },
+    "restaurant|1": {
+      "avg_demand": 26.3,
+      "avg_duration": 52.2,
+      "sessions": 364
+    },
+    "sightseeing|0": {
+      "avg_demand": 7.975,
+      "avg_duration": 100.8,
+      "sessions": 358
+    },
+    "sightseeing|1": {
+      "avg_demand": 19.409,
+      "avg_duration": 38.4,
+      "sessions": 605
+    }
+  },
+  "registered_user_defaults": {
+    "avg_demand": 18.0679,
+    "avg_sessions": 15.1
+  },
+  "median_charger_sessions": 7.0,
+  "feature_columns": [
+    "Location",
+    "TimeOfDay",
+    "ChargerCompany",
+    "ChargerType",
+    "IsWeekend",
+    "IsRegisteredUser",
+    "Duration",
+    "StartHour",
+    "StartDayOfWeek",
+    "StartMonth",
+    "StartDayOfMonth",
+    "HourSin",
+    "HourCos",
+    "DowSin",
+    "DowCos",
+    "ChargerHistAvgDemand",
+    "ChargerHistSessions",
+    "LocationHistAvgDemand",
+    "UserHistAvgDemand",
+    "UserHistSessions"
+  ]
+}

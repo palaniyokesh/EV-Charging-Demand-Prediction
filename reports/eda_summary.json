@@ -1,0 +1,46 @@
+{
+  "total_sessions": 72799,
+  "total_demand_kwh": 1269923.61,
+  "mean_demand_kwh": 17.444,
+  "median_demand_kwh": 14.1,
+  "mean_duration_min": 151.61,
+  "peak_hour_by_sessions": 18,
+  "peak_hour_by_mean_demand": 23,
+  "top_location_by_sessions": "public area",
+  "top_location_by_total_demand": "apartment",
+  "top_location_by_mean_demand": "accommodation",
+  "charger_type_stats": {
+    "0": {
+      "sessions": 57869,
+      "mean_demand": 17.057,
+      "mean_duration": 181.425
+    },
+    "1": {
+      "sessions": 14930,
+      "mean_demand": 18.946,
+      "mean_duration": 36.064
+    }
+  },
+  "company_stats": {
+    "0": {
+      "sessions": 27107,
+      "mean_demand": 16.691,
+      "mean_duration": 104.406
+    },
+    "1": {
+      "sessions": 45692,
+      "mean_demand": 17.891,
+      "mean_duration": 179.621
+    }
+  },
+  "weekend_vs_weekday": {
+    "0": {
+      "sessions": 53883,
+      "mean_demand": 17.387
+    },
+    "1": {
+      "sessions": 18916,
+      "mean_demand": 17.607
+    }
+  }
+}

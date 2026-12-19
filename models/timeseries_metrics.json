@@ -1,0 +1,41 @@
+{
+  "best_model": "Random Forest TS",
+  "holdout_days": 30,
+  "forecast_horizon_days": 30,
+  "holdout_resid_std": 782.53,
+  "projected_30d_total_kwh": 115570.65,
+  "projected_30d_daily_avg_kwh": 3852.35,
+  "model_comparison": [
+    {
+      "Model": "Random Forest TS",
+      "MAE": 490.59,
+      "RMSE": 856.79,
+      "MAPE_Pct": 27.93,
+      "R2": -0.3161,
+      "Recursive30d_RMSE": 1003.24
+    },
+    {
+      "Model": "LightGBM TS",
+      "MAE": 637.01,
+      "RMSE": 921.73,
+      "MAPE_Pct": 31.6,
+      "R2": -0.5232,
+      "Recursive30d_RMSE": 1099.74
+    },
+    {
+      "Model": "Ridge Autoregressor",
+      "MAE": 726.5,
+      "RMSE": 983.86,
+      "MAPE_Pct": 33.69,
+      "R2": -0.7354,
+      "Recursive30d_RMSE": 1334.64
+    },
+    {
+      "Model": "Seasonal Naive (Lag-7)",
+      "MAE": 684.75,
+      "RMSE": 1126.29,
+      "MAPE_Pct": 33.98,
+      "R2": -1.2743
+    }
+  ]
+}

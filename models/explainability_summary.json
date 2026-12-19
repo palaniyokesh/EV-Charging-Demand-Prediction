@@ -1,0 +1,440 @@
+{
+  "regression_feature_importance": [
+    {
+      "Feature": "Duration",
+      "Importance": 0.1806
+    },
+    {
+      "Feature": "UserHistAvgDemand",
+      "Importance": 0.11977
+    },
+    {
+      "Feature": "ChargerHistAvgDemand",
+      "Importance": 0.11834
+    },
+    {
+      "Feature": "ChargerHistSessions",
+      "Importance": 0.11147
+    },
+    {
+      "Feature": "UserHistSessions",
+      "Importance": 0.09502
+    },
+    {
+      "Feature": "LocationHistAvgDemand",
+      "Importance": 0.06429
+    },
+    {
+      "Feature": "StartMonth",
+      "Importance": 0.05562
+    },
+    {
+      "Feature": "StartDayOfMonth",
+      "Importance": 0.04949
+    },
+    {
+      "Feature": "HourCos",
+      "Importance": 0.03189
+    },
+    {
+      "Feature": "StartHour",
+      "Importance": 0.02991
+    },
+    {
+      "Feature": "HourSin",
+      "Importance": 0.02304
+    },
+    {
+      "Feature": "StartDayOfWeek",
+      "Importance": 0.0212
+    },
+    {
+      "Feature": "ChargerType",
+      "Importance": 0.01456
+    },
+    {
+      "Feature": "DowCos",
+      "Importance": 0.0106
+    },
+    {
+      "Feature": "DowSin",
+      "Importance": 0.01055
+    }
+  ],
+  "classification_feature_importance": [
+    {
+      "Feature": "ChargerType",
+      "Importance": 0.57516
+    },
+    {
+      "Feature": "Duration",
+      "Importance": 0.0895
+    },
+    {
+      "Feature": "UserHistAvgDemand",
+      "Importance": 0.05072
+    },
+    {
+      "Feature": "TimeOfDay_Evening",
+      "Importance": 0.03751
+    },
+    {
+      "Feature": "TimeOfDay_Night",
+      "Importance": 0.03294
+    },
+    {
+      "Feature": "ChargerCompany",
+      "Importance": 0.03111
+    },
+    {
+      "Feature": "IsRegisteredUser",
+      "Importance": 0.0198
+    },
+    {
+      "Feature": "ChargerHistAvgDemand",
+      "Importance": 0.01034
+    },
+    {
+      "Feature": "Location_resort",
+      "Importance": 0.00908
+    },
+    {
+      "Feature": "Location_hotel",
+      "Importance": 0.00905
+    },
+    {
+      "Feature": "UserHistSessions",
+      "Importance": 0.00868
+    },
+    {
+      "Feature": "Location_camping",
+      "Importance": 0.00842
+    },
+    {
+      "Feature": "HourCos",
+      "Importance": 0.00819
+    },
+    {
+      "Feature": "Location_company",
+      "Importance": 0.0073
+    },
+    {
+      "Feature": "ChargerHistSessions",
+      "Importance": 0.00701
+    }
+  ],
+  "regression_shap_importance": [
+    {
+      "Feature": "Duration",
+      "MeanAbsSHAP": 8.06653
+    },
+    {
+      "Feature": "ChargerType",
+      "MeanAbsSHAP": 3.29339
+    },
+    {
+      "Feature": "UserHistAvgDemand",
+      "MeanAbsSHAP": 2.16113
+    },
+    {
+      "Feature": "ChargerHistAvgDemand",
+      "MeanAbsSHAP": 0.67565
+    },
+    {
+      "Feature": "UserHistSessions",
+      "MeanAbsSHAP": 0.39108
+    },
+    {
+      "Feature": "ChargerHistSessions",
+      "MeanAbsSHAP": 0.2335
+    },
+    {
+      "Feature": "ChargerCompany",
+      "MeanAbsSHAP": 0.19828
+    },
+    {
+      "Feature": "StartMonth",
+      "MeanAbsSHAP": 0.19357
+    },
+    {
+      "Feature": "HourCos",
+      "MeanAbsSHAP": 0.16454
+    },
+    {
+      "Feature": "LocationHistAvgDemand",
+      "MeanAbsSHAP": 0.12417
+    },
+    {
+      "Feature": "StartHour",
+      "MeanAbsSHAP": 0.08153
+    },
+    {
+      "Feature": "Location_apartment",
+      "MeanAbsSHAP": 0.05928
+    },
+    {
+      "Feature": "StartDayOfMonth",
+      "MeanAbsSHAP": 0.05353
+    },
+    {
+      "Feature": "Location_public institution",
+      "MeanAbsSHAP": 0.04583
+    },
+    {
+      "Feature": "HourSin",
+      "MeanAbsSHAP": 0.04347
+    }
+  ],
+  "classification_shap_importance": [
+    {
+      "Feature": "Duration",
+      "MeanAbsSHAP": 2.9250500202178955
+    },
+    {
+      "Feature": "ChargerType",
+      "MeanAbsSHAP": 1.2350399494171143
+    },
+    {
+      "Feature": "UserHistAvgDemand",
+      "MeanAbsSHAP": 1.0309900045394897
+    },
+    {
+      "Feature": "ChargerHistAvgDemand",
+      "MeanAbsSHAP": 0.30932000279426575
+    },
+    {
+      "Feature": "ChargerHistSessions",
+      "MeanAbsSHAP": 0.1976899951696396
+    },
+    {
+      "Feature": "UserHistSessions",
+      "MeanAbsSHAP": 0.19302000105381012
+    },
+    {
+      "Feature": "StartMonth",
+      "MeanAbsSHAP": 0.11448000371456146
+    },
+    {
+      "Feature": "LocationHistAvgDemand",
+      "MeanAbsSHAP": 0.09114000201225281
+    },
+    {
+      "Feature": "HourCos",
+      "MeanAbsSHAP": 0.08814000338315964
+    },
+    {
+      "Feature": "ChargerCompany",
+      "MeanAbsSHAP": 0.08349999785423279
+    },
+    {
+      "Feature": "StartDayOfMonth",
+      "MeanAbsSHAP": 0.05341000109910965
+    },
+    {
+      "Feature": "StartHour",
+      "MeanAbsSHAP": 0.051660001277923584
+    },
+    {
+      "Feature": "HourSin",
+      "MeanAbsSHAP": 0.0372299998998642
+    },
+    {
+      "Feature": "DowSin",
+      "MeanAbsSHAP": 0.02930000051856041
+    },
+    {
+      "Feature": "StartDayOfWeek",
+      "MeanAbsSHAP": 0.024450000375509262
+    }
+  ],
+  "lime_examples": [
+    {
+      "case_label": "High-Demand Fast Charger",
+      "actual_demand": 25.6,
+      "predicted_demand": 17.58,
+      "actual_class": 1,
+      "predicted_high_prob": 0.7438,
+      "location": "public area",
+      "charger_type": 1,
+      "duration_min": 25,
+      "regression_contributions": [
+        {
+          "rule": "Duration <= -0.76",
+          "weight": -15.1208
+        },
+        {
+          "rule": "ChargerType > 0.00",
+          "weight": 10.6387
+        },
+        {
+          "rule": "Location_bus garage <= 0.00",
+          "weight": -10.053
+        },
+        {
+          "rule": "UserHistAvgDemand > -0.03",
+          "weight": 6.1107
+        },
+        {
+          "rule": "Location_market <= 0.00",
+          "weight": 1.5531
+        },
+        {
+          "rule": "Location_accommodation <= 0.00",
+          "weight": 1.5344
+        },
+        {
+          "rule": "Location_restaurant <= 0.00",
+          "weight": 1.4238
+        },
+        {
+          "rule": "ChargerHistAvgDemand > 0.62",
+          "weight": 1.3927
+        },
+        {
+          "rule": "Location_sightseeing <= 0.00",
+          "weight": -1.1126
+        },
+        {
+          "rule": "Location_golf <= 0.00",
+          "weight": 1.0799
+        }
+      ],
+      "classification_contributions": [
+        {
+          "rule": "Duration <= -0.76",
+          "weight": -0.4945
+        },
+        {
+          "rule": "ChargerType > 0.00",
+          "weight": 0.2418
+        },
+        {
+          "rule": "UserHistAvgDemand > -0.03",
+          "weight": 0.1595
+        },
+        {
+          "rule": "Location_bus garage <= 0.00",
+          "weight": -0.1449
+        },
+        {
+          "rule": "Location_golf <= 0.00",
+          "weight": 0.0792
+        },
+        {
+          "rule": "Location_sightseeing <= 0.00",
+          "weight": -0.0692
+        },
+        {
+          "rule": "ChargerHistAvgDemand > 0.62",
+          "weight": 0.0313
+        },
+        {
+          "rule": "-1.16 < DowSin <= -0.04",
+          "weight": 0.03
+        },
+        {
+          "rule": "Location_accommodation <= 0.00",
+          "weight": 0.0278
+        },
+        {
+          "rule": "Location_company <= 0.00",
+          "weight": 0.0258
+        }
+      ]
+    },
+    {
+      "case_label": "Normal-Demand Slow Charger",
+      "actual_demand": 8.9,
+      "predicted_demand": 16.91,
+      "actual_class": 0,
+      "predicted_high_prob": 0.9073,
+      "location": "apartment",
+      "charger_type": 0,
+      "duration_min": 155,
+      "regression_contributions": [
+        {
+          "rule": "ChargerType <= 0.00",
+          "weight": -10.5694
+        },
+        {
+          "rule": "TimeOfDay_Night <= 0.00",
+          "weight": 1.453
+        },
+        {
+          "rule": "-0.04 < UserHistAvgDemand <= -0.03",
+          "weight": 1.3954
+        },
+        {
+          "rule": "-0.26 < Duration <= 0.34",
+          "weight": 1.3603
+        },
+        {
+          "rule": "-0.67 < ChargerHistAvgDemand <= -0.18",
+          "weight": -1.0713
+        },
+        {
+          "rule": "Location_sightseeing <= 0.00",
+          "weight": -1.0504
+        },
+        {
+          "rule": "0.00 < ChargerCompany <= 1.00",
+          "weight": 0.8824
+        },
+        {
+          "rule": "Location_bus garage <= 0.00",
+          "weight": -0.7969
+        },
+        {
+          "rule": "Location_public parking lot <= 0.00",
+          "weight": -0.7738
+        },
+        {
+          "rule": "Location_camping <= 0.00",
+          "weight": 0.7276
+        }
+      ],
+      "classification_contributions": [
+        {
+          "rule": "-0.26 < Duration <= 0.34",
+          "weight": 0.3548
+        },
+        {
+          "rule": "ChargerType <= 0.00",
+          "weight": -0.2598
+        },
+        {
+          "rule": "Location_bus garage <= 0.00",
+          "weight": 0.2307
+        },
+        {
+          "rule": "-0.04 < UserHistAvgDemand <= -0.03",
+          "weight": 0.0928
+        },
+        {
+          "rule": "TimeOfDay_Night <= 0.00",
+          "weight": 0.0618
+        },
+        {
+          "rule": "Location_accommodation <= 0.00",
+          "weight": 0.056
+        },
+        {
+          "rule": "IsRegisteredUser <= 0.00",
+          "weight": -0.0318
+        },
+        {
+          "rule": "Location_public institution <= 0.00",
+          "weight": -0.0311
+        },
+        {
+          "rule": "Location_company <= 0.00",
+          "weight": 0.0252
+        },
+        {
+          "rule": "TimeOfDay_Morning > 0.00",
+          "weight": 0.0235
+        }
+      ]
+    }
+  ]
+}
